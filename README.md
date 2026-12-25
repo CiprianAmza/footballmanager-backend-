@@ -1,8 +1,7 @@
 [Personal project of a football manager game] Argus Football World ======
 
 <img width="1512" height="904" alt="image" src="https://github.com/user-attachments/assets/a7a620fe-d326-44d9-a4bc-e4374df964db" />
-
-
+-
  
 Project Overview
 
